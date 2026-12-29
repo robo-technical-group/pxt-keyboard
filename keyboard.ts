@@ -1,18 +1,18 @@
 //% block="Keyboard" color=#8B4513 icon="\uf11c"
 namespace KeyboardInput {
     export enum Modifiers {
-        None       = 0,
-        Shift      = 0b1,
-        Ctrl       = 0b10,
-        Alt        = 0b100,
-        AltGr      = 0b1000,
-        Meta       = 0b10000,
-        Acute      = 0b100000,
-        Grave      = 0b1000000,
-        Circumflex = 0b10000000,
-        Diaeresis  = 0b100000000,
-        Cedilla    = 0b1000000000,
-        Tilde      = 0b10000000000,
+        None = 0,
+        Shift = 1,
+        Ctrl = 1 << 1,
+        Alt = 1 << 2,
+        AltGr = 1 << 3,
+        Meta = 1 << 4,
+        Acute = 1 << 5,
+        Grave = 1 << 6,
+        Circumflex = 1 << 7,
+        Diaeresis = 1 << 8,
+        Cedilla = 1 << 9,
+        Tilde = 1 << 10,
     }
 
     export interface Key {
